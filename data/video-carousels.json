@@ -412,6 +412,14 @@
     "items": [
       {
         "platform": "youtube",
+        "videoId": "FbGuCUeonTs",
+        "title": "These mountains are giving me squiggly tryptamine vibes",
+        "url": "https://www.youtube.com/watch?v=FbGuCUeonTs",
+        "thumbnail": "https://i.ytimg.com/vi/FbGuCUeonTs/hqdefault.jpg",
+        "publishedAt": "2026-12-06T20:07:23Z"
+      },
+      {
+        "platform": "youtube",
         "videoId": "n4A6qBbiYFU",
         "title": "This forest is making my mind do weird wavy stuff",
         "url": "https://www.youtube.com/watch?v=n4A6qBbiYFU",
@@ -497,14 +505,6 @@
         "url": "https://www.youtube.com/watch?v=4us72A4bJ2I",
         "thumbnail": "https://i.ytimg.com/vi/4us72A4bJ2I/hqdefault.jpg",
         "publishedAt": "2026-09-12T10:25:21Z"
-      },
-      {
-        "platform": "youtube",
-        "videoId": "YHV6apChFwk",
-        "title": "SV Psychedelic 3D texture studio tool is out!",
-        "url": "https://www.youtube.com/watch?v=YHV6apChFwk",
-        "thumbnail": "https://i.ytimg.com/vi/YHV6apChFwk/hqdefault.jpg",
-        "publishedAt": "2026-09-10T15:21:06Z"
       }
     ]
   }
