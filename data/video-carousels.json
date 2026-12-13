@@ -103,6 +103,15 @@
       {
         "platform": "youtube",
         "platformLabel": "Short",
+        "videoId": "5q5lQ_NGKww",
+        "title": "This shrine is inducing some serious flashbacks",
+        "url": "https://www.youtube.com/shorts/5q5lQ_NGKww",
+        "thumbnail": "https://i.ytimg.com/vi/5q5lQ_NGKww/oar2.jpg",
+        "aspectRatio": "9 / 16"
+      },
+      {
+        "platform": "youtube",
+        "platformLabel": "Short",
         "videoId": "4Y6rm71Scck",
         "title": "Another quick flashback from last MoDem Festival.",
         "url": "https://www.youtube.com/shorts/4Y6rm71Scck",
@@ -197,15 +206,6 @@
         "title": "Seeing sound on various states of consciousness (synesthesia experiment)",
         "url": "https://www.youtube.com/shorts/M0Ep_kLHpeI",
         "thumbnail": "https://i.ytimg.com/vi/M0Ep_kLHpeI/oar2.jpg",
-        "aspectRatio": "9 / 16"
-      },
-      {
-        "platform": "youtube",
-        "platformLabel": "Short",
-        "videoId": "-Tv-kilkYY0",
-        "title": "This rocky path is going all funky on me (Audio/Visual replication experiment)",
-        "url": "https://www.youtube.com/shorts/-Tv-kilkYY0",
-        "thumbnail": "https://i.ytimg.com/vi/-Tv-kilkYY0/oar2.jpg",
         "aspectRatio": "9 / 16"
       }
     ]
@@ -412,6 +412,14 @@
     "items": [
       {
         "platform": "youtube",
+        "videoId": "5q5lQ_NGKww",
+        "title": "This shrine is inducing some serious flashbacks",
+        "url": "https://www.youtube.com/watch?v=5q5lQ_NGKww",
+        "thumbnail": "https://i.ytimg.com/vi/5q5lQ_NGKww/hqdefault.jpg",
+        "publishedAt": "2026-12-13T08:36:39Z"
+      },
+      {
+        "platform": "youtube",
         "videoId": "Ww-S8n2cdPU",
         "title": "Having a little chat with brother Metocin in the mountains",
         "url": "https://www.youtube.com/watch?v=Ww-S8n2cdPU",
@@ -497,14 +505,6 @@
         "url": "https://www.youtube.com/watch?v=yR_GJGrjoAE",
         "thumbnail": "https://i.ytimg.com/vi/yR_GJGrjoAE/hqdefault.jpg",
         "publishedAt": "2026-10-04T22:10:27Z"
-      },
-      {
-        "platform": "youtube",
-        "videoId": "GnCiV-9VyXM",
-        "title": "Just another random flashback",
-        "url": "https://www.youtube.com/watch?v=GnCiV-9VyXM",
-        "thumbnail": "https://i.ytimg.com/vi/GnCiV-9VyXM/hqdefault.jpg",
-        "publishedAt": "2026-09-28T15:42:34Z"
       }
     ]
   }
