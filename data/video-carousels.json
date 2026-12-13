@@ -412,6 +412,14 @@
     "items": [
       {
         "platform": "youtube",
+        "videoId": "Ww-S8n2cdPU",
+        "title": "Having a little chat with brother Metocin in the mountains",
+        "url": "https://www.youtube.com/watch?v=Ww-S8n2cdPU",
+        "thumbnail": "https://i.ytimg.com/vi/Ww-S8n2cdPU/hqdefault.jpg",
+        "publishedAt": "2026-12-12T21:04:05Z"
+      },
+      {
+        "platform": "youtube",
         "videoId": "FbGuCUeonTs",
         "title": "These mountains are giving me squiggly tryptamine vibes",
         "url": "https://www.youtube.com/watch?v=FbGuCUeonTs",
@@ -497,14 +505,6 @@
         "url": "https://www.youtube.com/watch?v=GnCiV-9VyXM",
         "thumbnail": "https://i.ytimg.com/vi/GnCiV-9VyXM/hqdefault.jpg",
         "publishedAt": "2026-09-28T15:42:34Z"
-      },
-      {
-        "platform": "youtube",
-        "videoId": "4us72A4bJ2I",
-        "title": "That moment when forest start to turn into DMT hyperspace",
-        "url": "https://www.youtube.com/watch?v=4us72A4bJ2I",
-        "thumbnail": "https://i.ytimg.com/vi/4us72A4bJ2I/hqdefault.jpg",
-        "publishedAt": "2026-09-12T10:25:21Z"
       }
     ]
   }
