@@ -412,6 +412,14 @@
     "items": [
       {
         "platform": "youtube",
+        "videoId": "NQ7CJE58cFw",
+        "title": "That moment when the purge from Aya hits you",
+        "url": "https://www.youtube.com/watch?v=NQ7CJE58cFw",
+        "thumbnail": "https://i.ytimg.com/vi/NQ7CJE58cFw/hqdefault.jpg",
+        "publishedAt": "2026-12-14T08:44:51Z"
+      },
+      {
+        "platform": "youtube",
         "videoId": "5q5lQ_NGKww",
         "title": "This shrine is inducing some serious flashbacks",
         "url": "https://www.youtube.com/watch?v=5q5lQ_NGKww",
@@ -497,14 +505,6 @@
         "url": "https://www.youtube.com/watch?v=9IwzARpdM9Q",
         "thumbnail": "https://i.ytimg.com/vi/9IwzARpdM9Q/hqdefault.jpg",
         "publishedAt": "2026-10-11T12:05:37Z"
-      },
-      {
-        "platform": "youtube",
-        "videoId": "yR_GJGrjoAE",
-        "title": "Having another meaningful conversation with my hyperspace neighbours",
-        "url": "https://www.youtube.com/watch?v=yR_GJGrjoAE",
-        "thumbnail": "https://i.ytimg.com/vi/yR_GJGrjoAE/hqdefault.jpg",
-        "publishedAt": "2026-10-04T22:10:27Z"
       }
     ]
   }
